@@ -19,7 +19,7 @@ This project introduces an AI-driven behavioral anomaly detection framework capa
 - 🤖 Behavioral anomaly detection using AI
 - 📊 Risk scoring engine
 - 🧠 Explainable AI incident reports
-- 🛡 MITRE ATT&CK mapping
+- 🛡 MITRE ATTACK mapping
 - 📈 Interactive CyberSOC Dashboard
 - 📉 Advanced analytics and visualizations
 
@@ -63,7 +63,7 @@ Risk levels:
 
 ---
 
-# 🛡 MITRE ATT&CK Integration
+# 🛡 MITRE ATTACK Integration
 
 Detected attacks are mapped to the MITRE ATT&CK framework for easier incident investigation.
 

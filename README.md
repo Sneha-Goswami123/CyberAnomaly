@@ -116,30 +116,33 @@ Examples include:
 Honeywell-CyberAnomaly/
 │
 ├── dashboard/
-│   ├── app.py
-│   ├── charts.py
-│   ├── components.py
-│   └── utils.py
+│   ├── app.py                 # Streamlit CyberSOC dashboard
+│   ├── charts.py              # Interactive visualizations
+│   ├── components.py          # Reusable dashboard components
+│   └── utils.py               # Helper functions
 │
 ├── data/
+│   ├── normal_logs.csv
+│   ├── attacked_logs.csv
+│   └── processed_logs.csv
 │
 ├── generator/
-│   ├── generate_logs.py
-│   └── attack_generator.py
+│   ├── generate_logs.py       # Synthetic enterprise log generation
+│   └── attack_generator.py    # Cyber attack simulation
 │
 ├── models/
-│   ├── feature_engineering.py
-│   ├── anomaly_detector.py
-│   ├── behavior_profile.py
-│   ├── risk_engine_final.py
-│   └── explainability.py
+│   ├── feature_engineering.py # Data preprocessing & feature extraction
+│   ├── behavior_profile.py    # User behavior profiling
+│   ├── anomaly_detector.py    # Ensemble anomaly detection
+│   ├── risk_engine_final.py   # Dynamic Risk Scoring
+│   └── explainability.py      # Explainability & MITRE ATT&CK mapping
 │
 ├── results/
 │   ├── final_security_report.csv
 │   └── incident_reports.csv
 │
-├── requirements.txt
-└── README.md
+├── requirements.txt           # Project dependencies
+└── README.md                  # Project documentation
 ```
 
 ---
